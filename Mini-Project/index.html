@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Product Store</h1>
+
+    <div class="controls">
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Product">
+
+        <select id="category">
+            <option value="all">All Categories</option>
+        </select>
+
+        <select id="price">
+            <option value="all">All Prices</option>
+            <option value="50">Below $50</option>
+            <option value="100">Below $100</option>
+            <option value="200">Below $200</option>
+        </select>
+    </div>
+
+    <h2 id="count">Total Products : </h2>
+
+    <div id="message"></div>
+
+    <div class="Total products" id="products"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
